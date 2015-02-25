@@ -22,3 +22,5 @@ Send a request to the specified provider endpoint. e.g. if you're using [passpor
 ```
 /auth/google
 ```
+
+More information on passport.js Providers available here: http://passportjs.org/guide/
