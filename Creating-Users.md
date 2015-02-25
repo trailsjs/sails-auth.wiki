@@ -1,10 +1,10 @@
 # <img src="http://cdn.tjw.io/images/sails-logo.png" height='43px' /> auth
 
-Creating a new User for sails-auth is as simple as creating a new Waterline object with the required fields.
+Creating a new User for sails-auth is as simple as creating a new Waterline object with the required fields. Just use **`User.register`**.
 
 ## Using local database Authentication
 ```js
-User.create({
+User.register({
     username: 'tjwebb',
     email: 'me@traviswebb.com'
   })
