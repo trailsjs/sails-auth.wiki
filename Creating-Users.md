@@ -23,7 +23,7 @@ POST /user
 {
   username: 'tjwebb',
   email: 'me@traviswebb.com',
-  password: 'test123'
+  password: 'test1234'
 }
 ```
 
