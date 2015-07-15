@@ -1,3 +1,5 @@
+This is taken from this discussion: tjwebb's answer in this discussion: https://github.com/tjwebb/sails-auth/issues/19
+
 There are three ways you can login:
 
 1. Use a 3rd party provider by navigating (GET) to /auth/<provider>, e.g. /auth/google. This will create a session and the browser will remain authenticated.
