@@ -1,4 +1,4 @@
-# <img src="http://cdn.tjw.io/images/sails-logo.png" height='43px' /> auth
+# sails auth
 
 Passport-based User Authentication system for sails.js applications.
 
